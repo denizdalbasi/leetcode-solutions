@@ -1,8 +1,8 @@
 # 3534. Path Existence Queries in a Graph II
 
-| Language | Approach                | Runtime | Memory   |
-| :------- | :---------------------- | :------ | :------- |
-| Python   | Greedy + Binary Lifting | 2039 ms | 83.44 MB |
+| Language | Runtime | Memory   |
+| :------- | ------- | :------- |
+| Python   | 1039 ms | 83.44 MB |
 
 ### Approach Analysis
 
