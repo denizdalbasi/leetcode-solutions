@@ -30,11 +30,15 @@ The breakdown of the problems I have solved so far. Each link leads directly to 
 | 236  | [Lowest Common Ancestor of a Binary Tree](./2-Medium/0236-lowest_common_ancestor_of_a_binary_tree/)                                         | 🟡 Medium  | Python   |
 | 337  | [House Robber III](./2-Medium/0337-house_robber_III/)                                                                                       | 🟡 Medium  | Python   |
 | 462  | [Minimum Moves to Equal Array Elements III](./2-Medium/0462-Minimum-Moves-Equal-Array-Elements_III/)                                        | 🟡 Medium  | Python   |
+| 1202 | [Smallest String With Swaps](./2-Medium/1202.%20Smallest%20String%20With%20Swaps/)                                                          | 🟡 Medium  | Python   |
+| 1357 | [Apply Discount Every n Orders](./2-Medium/1357.%20Apply%20Discount%20Every%20n%20Orders/)                                                | 🟡 Medium  | Python   |
+| 1524 | [Number of Sub-arrays With Odd Sum](./2-Medium/1524-number-of-sub-arrays-with-odd-sum/)                                                  | 🟡 Medium  | Python   |
 | 1846 | [Maximum Element After Decreasing and Rearranging](./2-Medium/1846-maximum_element_after_decreasing_and_rearranging/)                       | 🟡 Medium  | Python   |
 | 1871 | [Jump Game VII](./2-Medium/1871-Jump_game_VII/)                                                                                             | 🟡 Medium  | Python   |
 | 2069 | [Walking Robot Simulation II](./2-Medium/2069-walking_robot_simulation_II/)                                                                 | 🟡 Medium  | Python   |
 | 2265 | [Count Nodes Equal to Average of Subtree](./2-Medium/2265.-Count-Nodes-Equal-to-Average-of-Subtree/)                                        | 🟡 Medium  | Python   |
 | 2747 | [Count Zero Request Servers](./2-Medium/2747-count-zero-request-servers/)                                                                   | 🟡 Medium  | Python   |
+| 2914 | [Minimum Number of Changes to Make Binary String Beautiful](./2-Medium/2914-minimum-number-of-changes-to-make-binary-string-beatiful/)      | 🟡 Medium  | Python   |
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](./2-Medium/3105-Longest_Strictly_Increasing_or_Strictly_Decreasing_Subarray/) | 🟡 Medium  | Python   |
 | 3286 | [Find a Safe Walk Through a Grid](./2-Medium/3286-find_a_safe_walk_through_a_grid/)                                                         | 🟡 Medium  | Python   |
 | 3693 | [Climbing Stairs II](./2-Medium/3693-climbing-stairs-II/)                                                                                   | 🟡 Medium  | Python   |
@@ -56,21 +60,3 @@ The breakdown of the problems I have solved so far. Each link leads directly to 
 | 3317 | [Find the Number of Possible Ways for an Event](./3-Hard/3317-find_the_number_of_possible_ways_for_an_event/)                               | 🔴 Hard    | Python   |
 | 3505 | [Minimum Operations to Make Elements Within K-Subarray Equal](./3-Hard/3505-Minimum-Operations-to-Make-Elements-Within-K-Subarr...)         | 🔴 Hard    | Python   |
 | 3534 | [Path Existence Queries in a Graph](./3-Hard/3534-path-existance-quaries-in-a-graph/)                                                       | 🔴 Hard    | Python   |
-
----
-
-## Repository Structure
-
-Every problem is organized by its difficulty level category. Each folder holds the isolated code solution along with a local markdown write-up:
-
-```text
-├── 1-Easy/
-│   └── 0001_two_sum/
-│       ├── solution.py
-│       └── README.md
-├── 2-Medium/
-├── 3-Hard/
-├── .gitignore
-├── LICENSE
-└── README.md
-```
